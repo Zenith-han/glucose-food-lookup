@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>控糖食物速查</title>
+  <link rel="stylesheet" href="./styles.css?v=20">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="brand-line">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>手机速查版</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1>控糖食物速查</h1>
+          <p class="lead">用于日常选食时参考份量、血糖负荷和血糖生成指数，不替代医生或营养师建议。</p>
+        </div>
+
+        <div class="scale" aria-label="GI和GL说明">
+          <section class="scale-block">
+            <div class="scale-title">GI：血糖生成指数</div>
+            <p class="scale-copy">衡量含碳水食物引起血糖上升速度的指标。数值越高，通常升糖越快。</p>
+            <div class="scale-row" aria-label="GI分级">
+              <span class="scale-label low"><b>低GI</b><small>≤55</small></span>
+              <span class="scale-label mid"><b>中GI</b><small>56-69</small></span>
+              <span class="scale-label high"><b>高GI</b><small>≥70</small></span>
+            </div>
+          </section>
+
+          <section class="gl-note">
+            <b>GL：血糖负荷</b>
+            <span>结合一份食物的GI与碳水量，评估对血糖的总体影响。</span>
+            <div class="scale-row" aria-label="GL分级">
+              <span class="scale-label low"><b>低GL</b><small>≤10</small></span>
+              <span class="scale-label mid"><b>中GL</b><small>11-19</small></span>
+              <span class="scale-label high"><b>高GL</b><small>≥20</small></span>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="search-panel" aria-label="食物搜索">
+      <div class="search-head">
+        <label for="foodSearch">搜索食物</label>
+        <span>支持食物名、GI、建议关键词</span>
+      </div>
+      <div class="search-box">
+        <input id="foodSearch" type="search" placeholder="输入：米饭、馒头、西瓜、豆浆..." autocomplete="off">
+        <button id="clearSearch" type="button" aria-label="清空搜索">×</button>
+      </div>
+    </section>
+
+    <nav class="filters" aria-label="分类筛选">
+      <button type="button" class="filter is-active" data-filter="全部">全部</button>
+      <button type="button" class="filter" data-filter="主食">主食</button>
+      <button type="button" class="filter" data-filter="水果">水果</button>
+      <button type="button" class="filter" data-filter="饮品">饮品</button>
+      <button type="button" class="filter" data-filter="零食">零食</button>
+      <button type="button" class="filter" data-filter="高GI">高GI</button>
+    </nav>
+
+    <section class="rules" aria-label="核心规则">
+      <article>
+        <b>主食要定量</b>
+        <span>米饭、粥、面、薯类不要同餐叠加。</span>
+      </article>
+      <article>
+        <b>水果吃整果</b>
+        <span>果汁不等于水果，份量要小。</span>
+      </article>
+      <article>
+        <b>低GI也要看量</b>
+        <span>坚果、豆类、杂粮吃多了也会增加总热量。</span>
+      </article>
+    </section>
+
+    <section class="summary" aria-label="数据概览">
+      <div>
+        <strong id="itemCount">0</strong>
+        <span>条食物</span>
+      </div>
+      <div>
+        <strong id="categoryCount">0</strong>
+        <span>个分类</span>
+      </div>
+      <div>
+        <strong id="highCount">0</strong>
+        <span>高GI提醒</span>
+      </div>
+    </section>
+
+    <section id="results" class="results" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer wrap">
+    <p>说明：同一种食物会受品种、成熟度、加工和烹调方式影响。表内为常见做法下的保守速查判断。</p>
+  </footer>
+
+  <script src="./app.js?v=20"></script>
+</body>
+</html>
