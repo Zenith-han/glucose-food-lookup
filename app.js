@@ -12,6 +12,7 @@ const DATA = [
       { name: "粽子（糯米）", gi: "高GI", gl: "1个；GL高", advice: "只吃少量，不当正餐加量" },
       { name: "年糕/糍粑", gi: "高GI", gl: "1小块；GL高", advice: "少吃" },
       { name: "玉米饭/玉米渣饭", gi: "中GI", gl: "150 g；GL中", advice: "可替代部分白米饭" },
+      { name: "玉米糁粥/玉米粥", gi: "中-高GI", gl: "1碗；GL中-高", advice: "稀的更容易升糖" },
       { name: "杂豆米饭（米饭+杂豆）", gi: "中-低GI", gl: "150 g；GL中", advice: "优先" },
       { name: "米饭团/寿司饭（少糖醋）", gi: "中-高GI", gl: "1小份；GL中-高", advice: "看总量，别再叠加甜饮" }
     ]
@@ -29,11 +30,10 @@ const DATA = [
       { name: "莲藕（煮）", gi: "低-中GI", gl: "1小份；GL低-中", advice: "仍要按主食看" },
       { name: "藕粉（无糖）", gi: "低-中GI", gl: "1碗；GL低-中", advice: "看是否加糖" },
       { name: "甜藕粉/加糖藕粉", gi: "高GI", gl: "1碗；GL高", advice: "少吃" },
-      { name: "玉米棒/鲜玉米", gi: "中GI", gl: "半根到1根；GL中", advice: "可替代部分主食" },
-      { name: "玉米糁粥/玉米粥", gi: "中-高GI", gl: "1碗；GL中-高", advice: "稀的更容易升糖" },
+      { name: "甜玉米（鲜/煮）", gi: "低-中GI", gl: "半根到1根；GL中", advice: "可替代部分主食" },
+      { name: "糯玉米（蒸/煮）", gi: "中-高GI", gl: "半根到1根；GL中-高", advice: "按主食定量" },
       { name: "板栗（熟/烤）", gi: "中GI", gl: "5-8颗；GL中", advice: "少量" },
       { name: "熟杂豆（不加糖）", gi: "低GI", gl: "1小碗；GL低-中", advice: "优先" },
-      { name: "粉丝（绿豆粉丝）", gi: "低GI", gl: "1小份；GL低-中", advice: "看酱料和总量" },
       { name: "魔芋/魔芋丝", gi: "GI不适用", gl: "GL可忽略", advice: "可作配菜" },
       { name: "莲子（蒸）", gi: "低-中GI", gl: "1小把；GL低-中", advice: "少量即可" }
     ]
@@ -50,26 +50,27 @@ const DATA = [
       { name: "面条（煮软）", gi: "高GI", gl: "1小碗；GL高", advice: "少吃" },
       { name: "荞麦面/荞麦挂面", gi: "中GI", gl: "1小碗；GL中", advice: "看荞麦含量，越高越好" },
       { name: "米粉/河粉/米线", gi: "中-高GI", gl: "1小碗；GL中-高", advice: "少量" },
+      { name: "粉丝（绿豆粉丝）", gi: "低GI", gl: "1小份；GL低-中", advice: "看酱料和总量" },
       { name: "肠粉/米粉卷", gi: "高GI", gl: "1份；GL高", advice: "少吃" },
-      { name: "油条", gi: "高GI", gl: "1根；GL高", advice: "尽量少" },
-      { name: "烧饼/烙饼", gi: "中-高GI", gl: "1个；GL中-高", advice: "控量" },
-      { name: "方便面", gi: "高GI", gl: "1包；GL高", advice: "少吃" },
+      { name: "油条", gi: "高GI", gl: "1根；GL高", advice: "油炸高脂，尽量少" },
+      { name: "烧饼/烙饼", gi: "中-高GI", gl: "1个；GL中-高", advice: "常含油多，控量" },
+      { name: "方便面", gi: "高GI", gl: "1包；GL高", advice: "高油高钠，少吃" },
       { name: "全麦面包", gi: "中GI", gl: "2片；GL中", advice: "优先于白面包" }
     ]
   },
   {
     category: "坚果种子",
     items: [
-      { name: "花生", gi: "低GI", gl: "1小把；GL低", advice: "少量即可" },
-      { name: "杏仁", gi: "低GI", gl: "1小把；GL低", advice: "少量即可" },
-      { name: "核桃", gi: "低GI", gl: "1小把；GL低", advice: "少量即可" },
-      { name: "腰果", gi: "低GI", gl: "1小把；GL低", advice: "少量即可" },
-      { name: "开心果", gi: "低GI", gl: "1小把；GL低", advice: "少量即可" },
-      { name: "葵花籽", gi: "低GI", gl: "1小把；GL低", advice: "少量即可" },
-      { name: "南瓜子", gi: "低GI", gl: "1小把；GL低", advice: "少量即可" },
-      { name: "芝麻", gi: "低GI", gl: "1小勺；GL低", advice: "可撒在主食上" },
-      { name: "亚麻籽/奇亚籽", gi: "低GI", gl: "1小勺；GL低", advice: "可拌酸奶或粥" },
-      { name: "瓜子", gi: "低GI", gl: "1小把；GL低", advice: "别边看电视边吃太多" }
+      { name: "花生", gi: "低GI", gl: "1小把；GL低", advice: "低GI但高脂，少量" },
+      { name: "杏仁", gi: "低GI", gl: "1小把；GL低", advice: "低GI但高脂，少量" },
+      { name: "核桃", gi: "低GI", gl: "1小把；GL低", advice: "低GI但高脂，少量" },
+      { name: "腰果", gi: "低GI", gl: "1小把；GL低", advice: "低GI但高脂，少量" },
+      { name: "开心果", gi: "低GI", gl: "1小把；GL低", advice: "低GI但高脂，少量" },
+      { name: "葵花籽", gi: "低GI", gl: "1小把；GL低", advice: "低GI但高脂，少量" },
+      { name: "南瓜子", gi: "低GI", gl: "1小把；GL低", advice: "低GI但高脂，少量" },
+      { name: "芝麻", gi: "低GI", gl: "1小勺；GL低", advice: "高脂，少量点缀" },
+      { name: "亚麻籽/奇亚籽", gi: "低GI", gl: "1小勺；GL低", advice: "高脂，少量拌食" },
+      { name: "瓜子", gi: "低GI", gl: "1小把；GL低", advice: "高脂，别一把接一把" }
     ]
   },
   {
@@ -141,8 +142,8 @@ const DATA = [
       { name: "扁豆（熟）", gi: "低GI", gl: "GL低", advice: "优先" },
       { name: "毛豆（熟）", gi: "低GI", gl: "GL低", advice: "优先" },
       { name: "豆腐", gi: "低GI", gl: "GL低", advice: "优先" },
-      { name: "豆腐干", gi: "低GI", gl: "GL低", advice: "可作加餐，但看钠" },
-      { name: "腐竹（泡发）", gi: "低GI", gl: "GL低", advice: "少油少盐" },
+      { name: "豆腐干", gi: "低GI", gl: "GL低", advice: "低GI但常高钠，控量" },
+      { name: "腐竹（泡发）", gi: "低GI", gl: "GL低", advice: "低GI但脂肪高，少油控量" },
       { name: "无糖豆浆", gi: "低GI", gl: "GL低", advice: "优先" },
       { name: "甜豆浆/加糖豆浆", gi: "中GI", gl: "GL中", advice: "看配料表" },
       { name: "豆花（无糖）", gi: "低GI", gl: "GL低", advice: "优先" },
@@ -154,21 +155,21 @@ const DATA = [
     items: [
       { name: "苏打饼干/普通饼干", gi: "高GI", gl: "1小包；GL高", advice: "少吃" },
       { name: "全麦饼干", gi: "中GI", gl: "1小包；GL中", advice: "优先于普通饼干" },
-      { name: "蛋糕", gi: "中-高GI", gl: "1小块；GL中-高", advice: "少量" },
-      { name: "蛋挞", gi: "中GI", gl: "1个；GL中", advice: "少量" },
-      { name: "月饼", gi: "中-高GI", gl: "1/4个；GL高", advice: "切小块，不当正餐加量" },
+      { name: "蛋糕", gi: "中-高GI", gl: "1小块；GL中-高", advice: "高糖高脂，少量" },
+      { name: "蛋挞", gi: "中GI", gl: "1个；GL中", advice: "高糖高脂，少量" },
+      { name: "月饼", gi: "中-高GI", gl: "1/4个；GL高", advice: "高糖高脂，只吃小块" },
       { name: "汤圆", gi: "高GI", gl: "3-5个；GL高", advice: "少量" },
       { name: "绿豆甜品（加糖）", gi: "中GI", gl: "1小碗；GL中", advice: "少糖更好" },
       { name: "红豆甜品（加糖）", gi: "高GI", gl: "1小碗；GL高", advice: "少量" },
-      { name: "冰淇淋（含糖）", gi: "中GI", gl: "1小球；GL中", advice: "少量" },
+      { name: "冰淇淋（含糖）", gi: "中GI", gl: "1小球；GL中", advice: "高糖高脂，少量" },
       { name: "原味爆米花", gi: "中GI", gl: "1小碗；GL中", advice: "别加糖加奶油" },
       { name: "米饼/仙贝", gi: "高GI", gl: "1小包；GL高", advice: "少吃" },
-      { name: "黑巧克力（少糖）", gi: "低GI", gl: "1小块；GL低", advice: "看含糖量" },
+      { name: "黑巧克力（少糖）", gi: "低GI", gl: "1小块；GL低", advice: "低GI但高脂，看糖量" },
       { name: "蜂蜜", gi: "中GI", gl: "1小勺；GL低-中", advice: "尽量少加" },
       { name: "白砂糖/蔗糖", gi: "高GI", gl: "1小勺；GL高", advice: "能不加就不加" },
       { name: "果酱", gi: "中GI", gl: "1小勺；GL中", advice: "少量" },
-      { name: "芝麻糊/藕粉冲调（加糖）", gi: "高GI", gl: "1碗；GL高", advice: "少吃" },
-      { name: "麻花/油炸点心", gi: "高GI", gl: "1小根；GL高", advice: "少吃" },
+      { name: "芝麻糊/藕粉冲调（加糖）", gi: "高GI", gl: "1碗；GL高", advice: "加糖且可能高脂，少吃" },
+      { name: "麻花/油炸点心", gi: "高GI", gl: "1小根；GL高", advice: "油炸高脂，少吃" },
       { name: "糖果/葡萄糖片", gi: "高GI", gl: "少量；GL高", advice: "仅低血糖应急" }
     ]
   }
