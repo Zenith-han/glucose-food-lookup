@@ -12,7 +12,7 @@ const DATA = [
       { name: "粽子（糯米）", gi: "高GI", gl: "1个；GL高", advice: "只吃少量，不当正餐加量" },
       { name: "年糕/糍粑", gi: "高GI", gl: "1小块；GL高", advice: "少吃" },
       { name: "玉米饭/玉米渣饭", gi: "中GI", gl: "150 g；GL中", advice: "可替代部分白米饭" },
-      { name: "杂豆饭（绿豆/红豆/鹰嘴豆）", gi: "中-低GI", gl: "150 g；GL中", advice: "优先" },
+      { name: "杂豆米饭（米饭+杂豆）", gi: "中-低GI", gl: "150 g；GL中", advice: "优先" },
       { name: "米饭团/寿司饭（少糖醋）", gi: "中-高GI", gl: "1小份；GL中-高", advice: "看总量，别再叠加甜饮" }
     ]
   },
@@ -32,7 +32,7 @@ const DATA = [
       { name: "玉米棒/鲜玉米", gi: "中GI", gl: "半根到1根；GL中", advice: "可替代部分主食" },
       { name: "玉米糁粥/玉米粥", gi: "中-高GI", gl: "1碗；GL中-高", advice: "稀的更容易升糖" },
       { name: "板栗（熟/烤）", gi: "中GI", gl: "5-8颗；GL中", advice: "少量" },
-      { name: "绿豆/红豆/鹰嘴豆（熟）", gi: "低GI", gl: "1小碗；GL低-中", advice: "优先" },
+      { name: "熟杂豆（不加糖）", gi: "低GI", gl: "1小碗；GL低-中", advice: "优先" },
       { name: "粉丝（绿豆粉丝）", gi: "低GI", gl: "1小份；GL低-中", advice: "看酱料和总量" },
       { name: "魔芋/魔芋丝", gi: "GI不适用", gl: "GL可忽略", advice: "可作配菜" },
       { name: "莲子（蒸）", gi: "低-中GI", gl: "1小把；GL低-中", advice: "少量即可" }
@@ -137,7 +137,7 @@ const DATA = [
       { name: "黑豆（熟）", gi: "低GI", gl: "GL低", advice: "优先" },
       { name: "绿豆（熟）", gi: "低GI", gl: "GL低", advice: "优先" },
       { name: "红小豆（熟）", gi: "低GI", gl: "GL低", advice: "优先" },
-      { name: "鹰嘴豆（熟）", gi: "低GI", gl: "GL低", advice: "优先" },
+      { name: "鹰嘴豆（熟）", gi: "低GI", gl: "1小碗；GL低", advice: "优先" },
       { name: "扁豆（熟）", gi: "低GI", gl: "GL低", advice: "优先" },
       { name: "毛豆（熟）", gi: "低GI", gl: "GL低", advice: "优先" },
       { name: "豆腐", gi: "低GI", gl: "GL低", advice: "优先" },
@@ -158,8 +158,8 @@ const DATA = [
       { name: "蛋挞", gi: "中GI", gl: "1个；GL中", advice: "少量" },
       { name: "月饼", gi: "中-高GI", gl: "1/4个；GL高", advice: "切小块，不当正餐加量" },
       { name: "汤圆", gi: "高GI", gl: "3-5个；GL高", advice: "少量" },
-      { name: "绿豆甜品", gi: "中GI", gl: "1小碗；GL中", advice: "少糖更好" },
-      { name: "红豆甜品", gi: "高GI", gl: "1小碗；GL高", advice: "少量" },
+      { name: "绿豆甜品（加糖）", gi: "中GI", gl: "1小碗；GL中", advice: "少糖更好" },
+      { name: "红豆甜品（加糖）", gi: "高GI", gl: "1小碗；GL高", advice: "少量" },
       { name: "冰淇淋（含糖）", gi: "中GI", gl: "1小球；GL中", advice: "少量" },
       { name: "原味爆米花", gi: "中GI", gl: "1小碗；GL中", advice: "别加糖加奶油" },
       { name: "米饼/仙贝", gi: "高GI", gl: "1小包；GL高", advice: "少吃" },
